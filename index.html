@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yohann Roberts - Portfolio</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    .hero-box {
+      padding-top: 70px;
+      padding-bottom: 70px;
+      text-align: center;
+    }
+
+    .about-section {
+      padding-top: 60px;
+      padding-bottom: 60px;
+    }
+
+    .education-section {
+      padding-top: 60px;
+      padding-bottom: 60px;
+    }
+
+    .projects-section {
+      padding-top: 60px;
+      padding-bottom: 60px;
+    }
+
+    .experience-section {
+      padding-top: 60px;
+      padding-bottom: 60px;
+    }
+
+    .skills-section {
+      padding-top: 60px;
+      padding-bottom: 60px;
+    }
+
+    .contact-section {
+      padding-top: 60px;
+      padding-bottom: 60px;
+    }
+
+    .hobbies-section {
+      padding-top: 60px;
+      padding-bottom: 60px;
+    }
+
+    .profile-pic {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      margin: 0 auto 15px auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 52px;
+      font-weight: bold;
+    }
+
+    .section-title {
+      margin-bottom: 20px;
+      font-weight: bold;
+    }
+
+    .about-title {
+      margin-bottom: 20px;
+      font-weight: bold;
+    }
+
+    .education-title {
+      margin-bottom: 20px;
+      font-weight: bold;
+    }
+
+    .projects-title {
+      margin-bottom: 20px;
+      font-weight: bold;
+    }
+
+    .hobby-tag {
+      font-size: 14px;
+      padding: 8px 12px;
+      margin-right: 6px;
+      margin-bottom: 6px;
+    }
+
+    .skill-tag {
+      font-size: 14px;
+      padding: 8px 12px;
+      margin-right: 6px;
+      margin-bottom: 8px;
+    }
+
+    footer {
+      padding-top: 20px;
+      padding-bottom: 20px;
+      text-align: center;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top border-bottom">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Yohann Roberts</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="#hobbies">Hobbies</a></li>
+          <li class="nav-item ms-lg-2">
+            <button id="themeBtn" class="btn btn-outline-secondary btn-sm mt-1" onclick="changeTheme()">
+              Dark Mode
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="bg-body-secondary hero-box">
+    <div class="container text-center">
+      <img src="profile.jpg" alt="Photo of Yohann Roberts" class="profile-pic border border-3 border-primary">
+      <h1 class="display-5 fw-bold">Yohann Roberts</h1>
+      <p class="lead text-body-secondary">BSc (Hons) in Cloud Computing Student, TU Dublin</p>
+      <br>
+      <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#contactModal">
+        Quick Contact Info
+      </button>
+    </div>
+  </header>
+
+  <section id="about" class="about-section">
+    <div class="container">
+      <h2 class="section-title about-title mb-3">About Me</h2>
+      <p class="text-body-secondary">
+        I'm a final year Cloud Computing student at TU Dublin, AWS Cloud Practitioner and Azure Fundamentals certified. Most of my work is on the infrastructure side, setting up and managing cloud services, but this year I've also been getting into data visualisation with Tableau. This summer I spent two months on a programme at BTC's headquarters in the Bahamas, and before that I interned at M.Y.INK and was a Student Ambassador for TU Dublin. In my free time I make my own games, and I'm usually out hiking or up a mountain with my camera when I'm not at a screen. I'm now looking for graduate roles in cloud and infrastructure.
+      </p>
+    </div>
+  </section>
+
+  <section id="education" class="education-section bg-body-tertiary">
+    <div class="container">
+      <h2 class="section-title education-title mb-3">Education &amp; Module Grades</h2>
+      <p class="mb-1"><strong>BSc (Hons) in Cloud Computing</strong> - TU Dublin (2023 - Present)</p>
+      <p class="text-body-secondary small mb-3">Overall Weighted Average: <strong>68.2%</strong> | Credits Passed: <strong>165</strong></p>
+
+      <div class="mb-3">
+        <button id="edu-btn-4" class="btn btn-primary btn-sm me-1" onclick="showYear4Grades()">Year 4 (2026-27)</button>
+        <button id="edu-btn-3" class="btn btn-outline-primary btn-sm me-1" onclick="showYear3Grades()">Year 3 (2025-26)</button>
+        <button id="edu-btn-2" class="btn btn-outline-primary btn-sm me-1" onclick="showYear2Grades()">Year 2 (2024-25)</button>
+        <button id="edu-btn-1" class="btn btn-outline-primary btn-sm" onclick="showYear1Grades()">Year 1 (2023-24)</button>
+      </div>
+
+      <div id="grades-year-4">
+        <p class="small text-body-secondary mb-2">Cloud Computing Option — Results pending for all five modules.</p>
+        <div class="table-responsive">
+          <table class="table table-bordered table-hover bg-body">
+            <thead class="table-light">
+              <tr>
+                <th>Module</th>
+                <th>Credits</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Final Year Project</td><td>10</td><td>Pending</td></tr>
+              <tr><td>Private Cloud Architecture</td><td>5</td><td>Pending</td></tr>
+              <tr><td>System Operations Cloud</td><td>5</td><td>Pending</td></tr>
+              <tr><td>Data Visualisation</td><td>5</td><td>Pending</td></tr>
+              <tr><td>Ethics and IT/Data Governance</td><td>5</td><td>Pending</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div id="grades-year-3" style="display: none;">
+        <p class="small text-body-secondary mb-2">Year Average: <strong>68.0%</strong></p>
+        <div class="table-responsive">
+          <table class="table table-bordered table-hover bg-body">
+            <thead class="table-light">
+              <tr>
+                <th>Code</th>
+                <th>Module</th>
+                <th>Credits</th>
+                <th>Mark</th>
+                <th>Grade</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>CRDD H1200</td><td>Digital Transformation</td><td>5</td><td>74%</td><td>B+</td></tr>
+              <tr><td>WEBD H3001</td><td>Server-side Web Development</td><td>5</td><td>70%</td><td>B1</td></tr>
+              <tr><td>DATA H3013</td><td>Sustainable Data Structures &amp; Algorithms</td><td>10</td><td>67%</td><td>B2</td></tr>
+              <tr><td>OPSY H3003</td><td>Operating Systems</td><td>5</td><td>66%</td><td>B2</td></tr>
+              <tr><td>DBAS H3001</td><td>Big Data Technologies</td><td>5</td><td>64%</td><td>B2</td></tr>
+              <tr><td>EXLE H3035</td><td>Experiential Learning</td><td>30</td><td>—</td><td>PS (Pass)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div id="grades-year-2" style="display: none;">
+        <p class="small text-body-secondary mb-2">Year Average: <strong>62.0%</strong></p>
+        <div class="table-responsive">
+          <table class="table table-bordered table-hover bg-body">
+            <thead class="table-light">
+              <tr>
+                <th>Module</th>
+                <th>Credits</th>
+                <th>Mark</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Cloud Computing</td><td>5</td><td>66%</td></tr>
+              <tr><td>Web Development &amp; Technologies</td><td>10</td><td>64%</td></tr>
+              <tr><td>Project</td><td>10</td><td>63%</td></tr>
+              <tr><td>Databases</td><td>5</td><td>62%</td></tr>
+              <tr><td>Object Oriented Software Development</td><td>5</td><td>60%</td></tr>
+              <tr><td>Cyber Security</td><td>5</td><td>59%</td></tr>
+              <tr><td>Artificial Intelligence</td><td>5</td><td>59%</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div id="grades-year-1" style="display: none;">
+        <p class="small text-body-secondary mb-2">Year Average: <strong>73.0%</strong></p>
+        <div class="table-responsive">
+          <table class="table table-bordered table-hover bg-body">
+            <thead class="table-light">
+              <tr>
+                <th>Module</th>
+                <th>Credits</th>
+                <th>Mark</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Critical Skills Development</td><td>5</td><td>78%</td></tr>
+              <tr><td>Web User Experience &amp; Database Design</td><td>10</td><td>75%</td></tr>
+              <tr><td>The Nature of Enterprise Computing</td><td>10</td><td>74%</td></tr>
+              <tr><td>Software Development</td><td>10</td><td>73%</td></tr>
+              <tr><td>Social Media Communications</td><td>5</td><td>74%</td></tr>
+              <tr><td>Infrastructure (Architecture, OS &amp; Networks)</td><td>10</td><td>71%</td></tr>
+              <tr><td>Discrete Mathematics, Statistics &amp; Probability</td><td>10</td><td>68.7%</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="projects-section">
+    <div class="container">
+      <h2 class="section-title projects-title mb-3">Projects</h2>
+
+      <div class="mb-3">
+        <button id="btn-all" class="btn btn-primary btn-sm me-1" onclick="showAllProjects()">All</button>
+        <button id="btn-college" class="btn btn-outline-primary btn-sm me-1" onclick="showCollegeProjects()">College</button>
+        <button id="btn-personal" class="btn btn-outline-primary btn-sm" onclick="showPersonalProjects()">Personal</button>
+      </div>
+
+      <p id="projectCountText" class="text-body-secondary small">Showing 4 projects</p>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3 project-card" data-type="college">
+          <div class="card h-100">
+            <div class="card-body">
+              <span class="badge bg-primary mb-2">College</span>
+              <h5 class="card-title">Video Game Sales Dashboard</h5>
+              <p class="card-text text-body-secondary">
+                A Tableau workbook with four sheets and an interactive dashboard exploring global video game sales by platform, genre and region.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3 project-card" data-type="college">
+          <div class="card h-100">
+            <div class="card-body">
+              <span class="badge bg-primary mb-2">College</span>
+              <h5 class="card-title">Virtualised Storage Comparison</h5>
+              <p class="card-text text-body-secondary">
+                A report and screencast comparing virtualised storage options for a private cloud setup.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3 project-card" data-type="college">
+          <div class="card h-100">
+            <div class="card-body">
+              <span class="badge bg-primary mb-2">College</span>
+              <h5 class="card-title">AWS Cloud Operations Lab</h5>
+              <p class="card-text text-body-secondary">
+                Set up and managed AWS resources using only the AWS CLI, with each step documented.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3 project-card" data-type="personal">
+          <div class="card h-100">
+            <div class="card-body">
+              <span class="badge bg-success mb-2">Personal</span>
+              <h5 class="card-title">Roblox Game Development</h5>
+              <p class="card-text text-body-secondary">
+                I design, script and publish my own Roblox games under my studio, EZPZ Studio, building mobile-first and using Luau and Blender.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="experience-section bg-body-tertiary">
+    <div class="container">
+      <h2 class="section-title mb-3">Experience</h2>
+
+      <div class="card mb-3">
+        <div class="card-body">
+          <h5 class="card-title">Summer Programme - BTC (Bahamas Telecommunications Company), Headquarters</h5>
+          <h6 class="card-subtitle mb-2 text-body-secondary">Jul 2026 - Aug 2026</h6>
+          <p class="card-text">
+            Completed a summer programme at BTC's headquarters in the Bahamas, getting hands-on experience of how a national telecoms provider runs its networks and IT services.
+          </p>
+        </div>
+      </div>
+
+      <div class="card mb-3">
+        <div class="card-body">
+          <h5 class="card-title">Experiential Learning Programme - TU Dublin</h5>
+          <h6 class="card-subtitle mb-2 text-body-secondary">Year 3 (2025 - 2026) | 30 Credits</h6>
+          <p class="card-text">
+            Completed an in-school course designed to simulate what working in a real IT and software environment is like, working on practical team tasks, deadlines, and workplace workflows.
+          </p>
+        </div>
+      </div>
+
+      <div class="card mb-3">
+        <div class="card-body">
+          <h5 class="card-title">Student Ambassador - TU Dublin</h5>
+          <h6 class="card-subtitle mb-2 text-body-secondary">Year 3 (2025 - 2026)</h6>
+          <p class="card-text">
+            Represented the university at college events, talked to prospective students and their families about my course, and helped out with campus tours. I also helped run new student inductions and social events to help first years settle in.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-body">
+          <h5 class="card-title">Intern - M.Y.INK</h5>
+          <h6 class="card-subtitle mb-2 text-body-secondary">Internship</h6>
+          <p class="card-text">
+            Worked as an intern at M.Y.INK, supporting the team with day-to-day work.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="skills-section">
+    <div class="container">
+      <h2 class="section-title mb-3">Skills &amp; Certifications</h2>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <h5>Programming</h5>
+          <div class="mb-3">
+            <span class="badge text-bg-primary skill-tag">Python</span>
+            <span class="badge text-bg-primary skill-tag">C++</span>
+            <span class="badge text-bg-primary skill-tag">JavaScript</span>
+            <span class="badge text-bg-primary skill-tag">HTML, CSS &amp; Bootstrap</span>
+            <span class="badge text-bg-primary skill-tag">SQL</span>
+            <span class="badge text-bg-primary skill-tag">Luau</span>
+          </div>
+
+          <h5>Cloud &amp; DevOps</h5>
+          <div class="mb-3">
+            <span class="badge text-bg-info skill-tag">AWS (EC2, S3, IAM, VPC)</span>
+            <span class="badge text-bg-info skill-tag">AWS CLI</span>
+            <span class="badge text-bg-info skill-tag">Microsoft Azure</span>
+            <span class="badge text-bg-info skill-tag">VMware &amp; Virtualisation</span>
+            <span class="badge text-bg-info skill-tag">Docker</span>
+            <span class="badge text-bg-info skill-tag">Kubernetes</span>
+            <span class="badge text-bg-info skill-tag">Terraform</span>
+            <span class="badge text-bg-info skill-tag">Linux</span>
+            <span class="badge text-bg-info skill-tag">Git &amp; GitHub</span>
+          </div>
+
+          <h5>Data &amp; Tools</h5>
+          <div>
+            <span class="badge text-bg-secondary skill-tag">Tableau</span>
+            <span class="badge text-bg-secondary skill-tag">Blender</span>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <h5>Certifications &amp; Achievements</h5>
+          <ul class="list-group mt-3">
+            <li class="list-group-item">AWS Certified Cloud Practitioner</li>
+            <li class="list-group-item">Microsoft Certified: Azure Fundamentals (AZ-900)</li>
+            <li class="list-group-item">AWS Academy Cloud Foundations</li>
+            <li class="list-group-item">AWS Academy Cloud Architecting</li>
+            <li class="list-group-item">Cisco Networking Academy Courses</li>
+            <li class="list-group-item">Selected as a TU Dublin Student Ambassador (Year 3)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact-section bg-body-tertiary">
+    <div class="container">
+      <h2 class="section-title mb-3">Contact Me</h2>
+      <p class="text-body-secondary mb-4">Get in touch about graduate roles, internships or anything cloud relatted.</p>
+
+      <div class="row g-4">
+        <div class="col-md-6">
+          <p><strong>Email:</strong> <a href="mailto:yohann.roberts242@gmail.com">yohann.roberts242@gmail.com</a></p>
+          <p><strong>Location:</strong> Dublin, Ireland</p>
+          <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/yohannroberts" target="_blank">linkedin.com/in/yohannroberts</a></p>
+          <p><strong>GitHub:</strong> <a href="https://github.com/yohann2423" target="_blank">github.com/yohann2423</a></p>
+
+          <button type="button" class="btn btn-outline-primary btn-sm mt-2" data-bs-toggle="modal" data-bs-target="#contactModal">
+            Open Contact Modal
+          </button>
+        </div>
+
+        <div class="col-md-6">
+          <form id="contactForm" onsubmit="submitForm(event)">
+            <div class="mb-3">
+              <label for="userName" class="form-label">Name</label>
+              <input type="text" class="form-control" id="userName">
+            </div>
+
+            <div class="mb-3">
+              <label for="userEmail" class="form-label">Email</label>
+              <input type="email" class="form-control" id="userEmail">
+            </div>
+
+            <div class="mb-3">
+              <label for="userMessage" class="form-label">Message</label>
+              <textarea class="form-control" id="userMessage" rows="3"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <p id="formFeedback" class="mt-2 small"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="hobbies" class="hobbies-section">
+    <div class="container">
+      <h2 class="section-title mb-3">Hobbies &amp; Interets</h2>
+      <div>
+        <span class="badge text-bg-secondary hobby-tag">Game Development</span>
+        <span class="badge text-bg-secondary hobby-tag">Hiking</span>
+        <span class="badge text-bg-secondary hobby-tag">Mountaineering</span>
+        <span class="badge text-bg-secondary hobby-tag">Photography</span>
+      </div>
+    </div>
+  </section>
+
+  <footer class="border-top text-body-secondary">
+    <div class="container text-center">
+      <p class="mb-0">&copy; 2026 Yohann Roberts. Built with Bootstrap 5.</p>
+    </div>
+  </footer>
+
+  <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="contactModalLabel">Contact Information</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p><strong>Email:</strong> yohann.roberts242@gmail.com</p>
+          <p><strong>LinkedIn:</strong> linkedin.com/in/yohannroberts</p>
+          <p><strong>GitHub:</strong> github.com/yohann2423</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    function showYear4Grades() {
+      document.getElementById("grades-year-4").style.display = "block";
+      document.getElementById("grades-year-3").style.display = "none";
+      document.getElementById("grades-year-2").style.display = "none";
+      document.getElementById("grades-year-1").style.display = "none";
+      resetEducationButtons();
+      document.getElementById("edu-btn-4").className = "btn btn-primary btn-sm me-1";
+    }
+
+    function showYear3Grades() {
+      document.getElementById("grades-year-4").style.display = "none";
+      document.getElementById("grades-year-3").style.display = "block";
+      document.getElementById("grades-year-2").style.display = "none";
+      document.getElementById("grades-year-1").style.display = "none";
+      resetEducationButtons();
+      document.getElementById("edu-btn-3").className = "btn btn-primary btn-sm me-1";
+    }
+
+    function showYear2Grades() {
+      document.getElementById("grades-year-4").style.display = "none";
+      document.getElementById("grades-year-3").style.display = "none";
+      document.getElementById("grades-year-2").style.display = "block";
+      document.getElementById("grades-year-1").style.display = "none";
+      resetEducationButtons();
+      document.getElementById("edu-btn-2").className = "btn btn-primary btn-sm me-1";
+    }
+
+    function showYear1Grades() {
+      document.getElementById("grades-year-4").style.display = "none";
+      document.getElementById("grades-year-3").style.display = "none";
+      document.getElementById("grades-year-2").style.display = "none";
+      document.getElementById("grades-year-1").style.display = "block";
+      resetEducationButtons();
+      document.getElementById("edu-btn-1").className = "btn btn-primary btn-sm";
+    }
+
+    function resetEducationButtons() {
+      document.getElementById("edu-btn-4").className = "btn btn-outline-primary btn-sm me-1";
+      document.getElementById("edu-btn-3").className = "btn btn-outline-primary btn-sm me-1";
+      document.getElementById("edu-btn-2").className = "btn btn-outline-primary btn-sm me-1";
+      document.getElementById("edu-btn-1").className = "btn btn-outline-primary btn-sm";
+    }
+
+    function showAllProjects() {
+      var cards = document.getElementsByClassName("project-card");
+      var count = 0;
+
+      for (var i = 0; i < cards.length; i++) {
+        cards[i].style.display = "block";
+        count = count + 1;
+      }
+
+      document.getElementById("projectCountText").innerHTML = "Showing " + count + " projects";
+      resetProjectButtons();
+      document.getElementById("btn-all").className = "btn btn-primary btn-sm me-1";
+    }
+
+    function showCollegeProjects() {
+      var cards = document.getElementsByClassName("project-card");
+      var count = 0;
+
+      for (var i = 0; i < cards.length; i++) {
+        if (cards[i].getAttribute("data-type") === "college") {
+          cards[i].style.display = "block";
+          count = count + 1;
+        } else {
+          cards[i].style.display = "none";
+        }
+      }
+
+      updateProjectCountText(count);
+      resetProjectButtons();
+      document.getElementById("btn-college").className = "btn btn-primary btn-sm me-1";
+    }
+
+    function showPersonalProjects() {
+      var cards = document.getElementsByClassName("project-card");
+      var count = 0;
+
+      for (var i = 0; i < cards.length; i++) {
+        if (cards[i].getAttribute("data-type") === "personal") {
+          cards[i].style.display = "block";
+          count = count + 1;
+        } else {
+          cards[i].style.display = "none";
+        }
+      }
+
+      updateProjectCountText(count);
+      resetProjectButtons();
+      document.getElementById("btn-personal").className = "btn btn-primary btn-sm";
+    }
+
+    function resetProjectButtons() {
+      document.getElementById("btn-all").className = "btn btn-outline-primary btn-sm me-1";
+      document.getElementById("btn-college").className = "btn btn-outline-primary btn-sm me-1";
+      document.getElementById("btn-personal").className = "btn btn-outline-primary btn-sm";
+    }
+
+    function updateProjectCountText(count) {
+      if (count === 1) {
+        document.getElementById("projectCountText").innerHTML = "Showing 1 project";
+      } else {
+        document.getElementById("projectCountText").innerHTML = "Showing " + count + " projects";
+      }
+    }
+
+    function changeTheme() {
+      var htmlTag = document.documentElement;
+      var currentTheme = htmlTag.getAttribute("data-bs-theme");
+      var themeButton = document.getElementById("themeBtn");
+
+      if (currentTheme === "light") {
+        htmlTag.setAttribute("data-bs-theme", "dark");
+        themeButton.innerHTML = "Light Mode";
+      } else {
+        htmlTag.setAttribute("data-bs-theme", "light");
+        themeButton.innerHTML = "Dark Mode";
+      }
+    }
+
+    function submitForm(event) {
+      event.preventDefault();
+
+      var name = document.getElementById("userName").value;
+      var email = document.getElementById("userEmail").value;
+      var message = document.getElementById("userMessage").value;
+      var feedback = document.getElementById("formFeedback");
+
+      if (name === "") {
+        feedback.style.color = "red";
+        feedback.innerHTML = "Please enter your name.";
+      } else if (email === "") {
+        feedback.style.color = "red";
+        feedback.innerHTML = "Please enter your email.";
+      } else if (message === "") {
+        feedback.style.color = "red";
+        feedback.innerHTML = "Please enter a message.";
+      } else {
+        feedback.style.color = "green";
+        feedback.innerHTML = "Thanks " + name + "! Your message has been sent.";
+        document.getElementById("contactForm").reset();
+      }
+    }
+  </script>
+</body>
+</html>
