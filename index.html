@@ -59,15 +59,22 @@
       padding-bottom: 60px;
     }
 
-     .profile-pic {
-      width: 150px;
-      height: 150px;
-      border-radius: 50%;
-      object-fit: cover;
-      object-position: center top;
-      display: block;
-      margin: 0 auto 15px auto;
-  }
+.profile-pic {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin: 0 auto 15px auto;
+}
+
+.profile-pic img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 55% 30%;
+  transform: scale(2);
+  transform-origin: 55% 30%;
+}
 
     .section-title {
       margin-bottom: 20px;
@@ -141,7 +148,9 @@
 
   <header class="bg-body-secondary hero-box">
     <div class="container text-center">
-      <img src="profile.jpg" alt="Photo of Yohann Roberts" class="profile-pic border border-3 border-primary">
+     <div class="profile-pic border border-3 border-primary">
+  <img src="profile.jpg" alt="Photo of Yohann Roberts">
+</div>
       <h1 class="display-5 fw-bold">Yohann Roberts</h1>
       <p class="lead text-body-secondary">BSc (Hons) in Cloud Computing Student, TU Dublin</p>
       <br>
